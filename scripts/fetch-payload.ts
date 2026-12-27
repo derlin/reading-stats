@@ -3,7 +3,7 @@
 import { writeFileSync } from 'node:fs';
 import { validatePayload } from '../src/data/validatePayload.ts';
 
-const SOURCE = 'https://booktrack.derlin.ch/api/public/readlog.json';
+const SOURCE = 'https://booktrack.derl.in/api/public/readlog.json';
 const OUT = new URL('../src/data/payload.json', import.meta.url);
 
 const { CF_ACCESS_CLIENT_ID: id, CF_ACCESS_CLIENT_SECRET: secret } = process.env;
